@@ -19,7 +19,7 @@ Python, Go, Node.js(TypeScript, Express)로 만들고 있어요. 화면이 필�
 Linux 위에서 SQLite, Redis, ClickHouse를 다루고, 반복되는 일은 Bash와 GitHub Actions에 맡겨요.
 
 #### 💚 앞으로는요,
-익명성이 보장되는 안전한 인터넷 세상을 만들고 싶고 지금의 KISA와 한국 ISP들이 하는 행태처럼은 만들고 싶지 않아요.  
+익명성이 보장되는 안전한 인터넷 세상과 탄탄한 인프라를 만들고 싶고 지금의 KISA와 한국 ISP들이 하는 행태처럼은 만들고 싶지 않아요.  
 ( 한국 ISP에 악감정은 없습니다 )
 
 ----
