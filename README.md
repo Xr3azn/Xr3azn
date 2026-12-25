@@ -24,6 +24,10 @@ Linux 위에서 SQLite, Redis, ClickHouse를 다루고, 반복되는 일은 Bash
 
 ----
 
+[![Xr3azn's GitHubCard](https://githubcard.com/Xr3azn.svg?d=uhzDZItSDgL6)](https://githubcard.com/Xr3azn/card?utm_source=github&utm_medium=readme)
+
+----
+
 ### 💪 Skills
 
 #### Network
