@@ -1,94 +1,68 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:22C55E&height=220&section=header&text=Xr3azn&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Junior%20Network%20Engineer%20%7C%20Backend%20%7C%20Automation&descAlignY=55&descSize=18" alt="Xr3azn header" />
-</div>
+### 👋 Nice ways to reach me
+[![Website](https://img.shields.io/badge/Website_&_Portfolio-EA4B67?style=flat-square&logoColor=white)](https://xr3azn.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/xr3azn)
+[![Instagram @xr3azn_](https://img.shields.io/badge/@xr3azn__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/xr3azn_)
+[![GitHub](https://img.shields.io/badge/Xr3azn-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Xr3azn)
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=780&lines=Building+systems+that+connect+people+and+machines;Learning+through+real+projects+and+experiments;Exploring+networking%2C+backend%2C+and+automation" alt="Typing SVG" />
-  </a>
-</div>
+----
+안녕하세요! 서울에 살며 성남테크노과학고등학교 정보보안과에 다니고 있는 김건우입니다. 😊  
+네트워크랑 백엔드를 좋아해서 직접 쓸 수 있는 걸 만들고 현장에 나가 장비도 만지고 있어요.   
 
-<div align="center">
-  <a href="https://github.com/Xr3azn">
-    <img src="https://img.shields.io/badge/GitHub-Xr3azn-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub badge" />
-  </a>
-  <a href="https://xr3azn.com">
-    <img src="https://img.shields.io/badge/Website-xr3azn.com-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website badge" />
-  </a>
-  <a href="https://instagram.com/xr3azn_">
-    <img src="https://img.shields.io/badge/Instagram-@xr3azn_-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram badge" />
-  </a>
-  <a href="https://linkedin.com/in/xr3azn">
-    <img src="https://img.shields.io/badge/LinkedIn-in%2Fxr3azn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" />
-  </a>
-</div>
+#### 🌐 네트워크는요!
+직접 서비스를 운영하며 현장에서 장비를 운용하고 유지보수 하면서 주변 지인들을 통해 많이 배우고 있어요.   
+요즘은 BGP, OSPF 같은 라우팅과 SNMP, NetFlow, sFlow로 네트워크를 들여다보는 일에 관심이 많아요.
 
-## About
+#### 🖥️ 백엔드는요!
+Python, Go, Node.js(TypeScript, Express)로 만들고 있어요. 화면이 필요하면 React와 Next.js도 써요.
 
-안녕하세요? 저는 대한민국에서 활동하고 있는 네트워크 미래인재 꿈나무! 학생 Junior Network Engineer 김건우 입니다!
+#### ☁️ 인프라와 데이터는요!
+Linux 위에서 SQLite, Redis, ClickHouse를 다루고, 반복되는 일은 Bash와 GitHub Actions에 맡겨요.
 
-( 이런 분야에서 활동하고 계신 분들중에 김건우 라는 이름이 많이 보이군요)
+#### 💚 앞으로는요,
+익명성이 보장되는 안전한 인터넷 세상을 만들고 싶고 지금의 KISA와 한국 ISP들이 하는 행태처럼은 만들고 싶지 않아요.  
+( 한국 ISP에 악감정은 없습니다 )
 
-이번에 깃허브를 새로 시작하게 되었습니다.
+----
 
-저는 네트워크와 백엔드를 중심으로 실제로 사용할 수 있는 프로젝트를 만들어보고, 직접 현장에 나가 유지보수 및 장비를 운용하고 있습니다.
+### 💪 Skills
 
-또한, 자랑스러운 우리 TeamWicked 와 WickedHost의 소속되어, CTO로 인프라 유지보수를 맡고있습니다.
+#### Network
+![BGP](https://img.shields.io/badge/BGP-1D4ED8?style=flat-square&logoColor=white)
+![OSPF](https://img.shields.io/badge/OSPF-0369A1?style=flat-square&logoColor=white)
+![VLAN](https://img.shields.io/badge/VLAN-0F766E?style=flat-square&logoColor=white)
+![RPKI](https://img.shields.io/badge/RPKI-4338CA?style=flat-square&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-334155?style=flat-square&logoColor=white)
 
-계속 지켜봐주신다면 기술을 통해 인터넷 세상을 더욱 이롭고 안전하게 만드는 엔지니어로 성장하겠습니다!
+#### Observability
+![SNMP](https://img.shields.io/badge/SNMP-0E7490?style=flat-square&logoColor=white)
+![NetFlow](https://img.shields.io/badge/NetFlow-1D4ED8?style=flat-square&logoColor=white)
+![sFlow](https://img.shields.io/badge/sFlow-0369A1?style=flat-square&logoColor=white)
+![Syslog](https://img.shields.io/badge/Syslog-334155?style=flat-square&logoColor=white)
 
-## Tech Stack
+#### Backend & APIs
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
-<div align="center">
+#### Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### Languages
+#### Data
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+#### Platform & CI/CD
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Runtime and Frameworks
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=111827)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=next.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white)
-
-### Infrastructure and Tools
-
-![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC2626?style=for-the-badge&logo=redis&logoColor=white)
-
-</div>
-
-## Metrics and Activity
-
-<div align="center">
-  <img width="495" height="195" src="https://github-readme-stats.vercel.app/api?username=Xr3azn&card_width=495&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=22C55E&icon_color=22C55E&text_color=CBD5E1&bg_color=0F172A" alt="GitHub stats" />
-  <img width="495" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xr3azn&card_width=495&layout=compact&hide_border=true&title_color=22C55E&text_color=CBD5E1&bg_color=0F172A" alt="Top languages" />
-</div>
-
-Contact
-
-<div align="center">
-<a href="https://xr3azn.com">
-<img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-</a>
-<a href="https://github.com/Xr3azn">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://instagram.com/xr3azn_">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://linkedin.com/in/xr3azn">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-</div>
-
-<br />
-
-</div>
+#### Focus & Strengths
+- 현장에서 직접 해 보는 네트워크 장비 운용과 유지보수
+- 네트워크를 중심으로 한, 실제로 쓸 수 있는 백엔드 프로젝트
+- 프로젝트와 실험으로 배워 가는 자동화
